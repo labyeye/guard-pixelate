@@ -1,0 +1,343 @@
+[2026-06-19 14:15:57] INFO: MongoDB connected: ac-mdm3vof-shard-00-02.9begz4r.mongodb.net
+[2026-06-19 14:15:57] INFO: NestGuard backend running on port 5000
+[2026-06-19 14:15:57] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 14:32:52] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 14:32:52] INFO: NestGuard backend running on port 5000
+[2026-06-19 14:32:52] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 14:33:21] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:03:21 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:34:51] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:04:51 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:35:11] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:05:11 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:35:57] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:05:57 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:36:03] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:06:03 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:36:23] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:06:23 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:37:49] INFO: ::1 - - [19/Jun/2026:09:07:49 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.8655"
+[2026-06-19 14:41:16] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-06-19 14:41:16] INFO: NestGuard backend running on port 5000
+[2026-06-19 14:41:16] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 14:41:36] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:11:36 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:42:42] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:12:42 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "okhttp/4.9.2"
+[2026-06-19 14:42:54] INFO: MongoDB connected: ac-mdm3vof-shard-00-02.9begz4r.mongodb.net
+[2026-06-19 14:42:54] INFO: NestGuard backend running on port 5000
+[2026-06-19 14:42:54] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 14:47:19] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 14:47:19] INFO: NestGuard backend running on port 5000
+[2026-06-19 14:47:19] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 14:47:40] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:17:40 +0000] "POST /api/auth/login HTTP/1.1" 200 793 "-" "okhttp/4.9.2"
+[2026-06-19 14:47:41] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:17:41 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 14:49:34] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:19:34 +0000] "POST /api/auth/logout HTTP/1.1" 200 64 "-" "okhttp/4.9.2"
+[2026-06-19 14:49:43] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:19:43 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-06-19 14:49:43] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:19:43 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 14:49:53] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:19:53 +0000] "GET /api/pickups/history HTTP/1.1" 200 106 "-" "okhttp/4.9.2"
+[2026-06-19 14:57:10] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 14:57:10] INFO: NestGuard backend running on port 5000
+[2026-06-19 14:57:10] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 14:57:20] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:27:20 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 14:58:49] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:28:49 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:00:18] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:30:18 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:03:02] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:33:02 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:12:37] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:42:37 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:12:42] INFO: ::ffff:127.0.0.1 - - [19/Jun/2026:09:42:42 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 464 "-" "okhttp/4.9.2"
+[2026-06-19 15:16:32] INFO: ::ffff:192.168.1.134 - - [19/Jun/2026:09:46:32 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 15:18:40] INFO: ::ffff:192.168.1.134 - - [19/Jun/2026:09:48:40 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:18:52] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:48:52 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-06-19 15:18:54] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:48:54 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 15:19:01] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:49:01 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 464 "-" "okhttp/4.9.2"
+[2026-06-19 15:19:03] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:49:03 +0000] "GET /api/parents?limit=100 HTTP/1.1" 200 491 "-" "okhttp/4.9.2"
+[2026-06-19 15:19:14] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:49:14 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:20:12] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:50:12 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:20:13] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:50:13 +0000] "GET /api/parents?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:23:00] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:53:00 +0000] "GET /api/parents?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:28:22] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:58:22 +0000] "GET /api/parents?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:28:57] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:09:58:57 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:29:00] INFO: ::ffff:192.168.1.134 - - [19/Jun/2026:09:59:00 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:30:34] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:00:34 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:32:17] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:02:17 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:32:22] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:02:22 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:33:28] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:03:28 +0000] "POST /api/students HTTP/1.1" 201 463 "-" "okhttp/4.9.2"
+[2026-06-19 15:33:28] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:03:28 +0000] "POST /api/parents HTTP/1.1" 201 490 "-" "okhttp/4.9.2"
+[2026-06-19 15:33:29] ERROR: request to http://localhost:8000/face/register failed, reason: 
+FetchError: request to http://localhost:8000/face/register failed, reason: 
+    at ClientRequest.<anonymous> (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\node-fetch\lib\index.js:1501:11)
+    at ClientRequest.emit (node:events:531:35)
+    at emitErrorEvent (node:_http_client:105:11)
+    at Socket.socketErrorListener (node:_http_client:518:5)
+    at Socket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-06-19 15:33:29] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:03:29 +0000] "POST /api/face/register-parent HTTP/1.1" 500 93 "-" "okhttp/4.9.2"
+[2026-06-19 15:33:29] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:03:29 +0000] "POST /api/guardians HTTP/1.1" 404 45 "-" "okhttp/4.9.2"
+[2026-06-19 15:33:43] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 15:33:43] INFO: NestGuard backend running on port 5000
+[2026-06-19 15:33:43] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 15:39:03] INFO: ::ffff:192.168.1.134 - - [19/Jun/2026:10:09:03 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 15:39:03] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:09:03 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 15:39:32] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:09:32 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 876 "-" "okhttp/4.9.2"
+[2026-06-19 15:40:55] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:10:55 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:44:18] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:14:18 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 464 "-" "okhttp/4.9.2"
+[2026-06-19 15:45:16] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:15:16 +0000] "POST /api/students HTTP/1.1" 201 461 "-" "okhttp/4.9.2"
+[2026-06-19 15:45:17] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:15:17 +0000] "POST /api/parents HTTP/1.1" 201 451 "-" "okhttp/4.9.2"
+[2026-06-19 15:45:18] ERROR: request to http://localhost:8000/face/register failed, reason: 
+FetchError: request to http://localhost:8000/face/register failed, reason: 
+    at ClientRequest.<anonymous> (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\node-fetch\lib\index.js:1501:11)
+    at ClientRequest.emit (node:events:531:35)
+    at emitErrorEvent (node:_http_client:105:11)
+    at Socket.socketErrorListener (node:_http_client:518:5)
+    at Socket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-06-19 15:45:18] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:15:18 +0000] "POST /api/face/register-parent HTTP/1.1" 500 93 "-" "okhttp/4.9.2"
+[2026-06-19 15:45:18] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:15:18 +0000] "POST /api/guardians HTTP/1.1" 404 45 "-" "okhttp/4.9.2"
+[2026-06-19 15:45:58] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 15:45:58] INFO: NestGuard backend running on port 5000
+[2026-06-19 15:45:58] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 15:46:13] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 15:46:13] INFO: NestGuard backend running on port 5000
+[2026-06-19 15:46:13] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 15:46:17] ERROR: E11000 duplicate key error collection: test.students index: admissionNumber_1_schoolId_1 dup key: { admissionNumber: "Dhsn", schoolId: ObjectId('6a35091299d9c91ea43daf69') }
+MongoServerError: E11000 duplicate key error collection: test.students index: admissionNumber_1_schoolId_1 dup key: { admissionNumber: "Dhsn", schoolId: ObjectId('6a35091299d9c91ea43daf69') }
+    at InsertOneOperation.handleOk (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\operations\execute_operation.js:214:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\operations\execute_operation.js:78:16)
+    at async Collection.insertOne (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\collection.js:154:16)
+[2026-06-19 15:46:17] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:16:17 +0000] "POST /api/students HTTP/1.1" 409 60 "-" "okhttp/4.9.2"
+[2026-06-19 15:46:36] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:16:36 +0000] "POST /api/students HTTP/1.1" 201 461 "-" "okhttp/4.9.2"
+[2026-06-19 15:46:39] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:16:39 +0000] "POST /api/parents HTTP/1.1" 201 451 "-" "okhttp/4.9.2"
+[2026-06-19 15:47:13] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:17:13 +0000] "POST /api/face/register-parent HTTP/1.1" 200 122 "-" "okhttp/4.9.2"
+[2026-06-19 15:47:14] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:17:14 +0000] "POST /api/guardians HTTP/1.1" 201 1141 "-" "okhttp/4.9.2"
+[2026-06-19 15:47:18] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:17:18 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 874 "-" "okhttp/4.9.2"
+[2026-06-19 15:48:21] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:18:21 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 15:49:13] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:19:13 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:49:16] INFO: ::ffff:192.168.1.134 - - [19/Jun/2026:10:19:16 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 15:51:34] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-06-19 15:52:18] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:22:18 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 15:57:32] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:27:32 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-06-19 15:57:35] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:27:35 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 15:58:21] ERROR: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Error: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+    at Object.verifyFace (D:\projects\final-pixelate copy\NestGuard\backend\src\services\python.service.js:39:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async verifyParentFace (D:\projects\final-pixelate copy\NestGuard\backend\src\modules\faceRecognition\face.controller.js:40:20)
+[2026-06-19 15:58:21] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:28:21 +0000] "POST /api/face/verify-parent HTTP/1.1" 500 626 "-" "okhttp/4.9.2"
+[2026-06-19 15:59:18] ERROR: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Error: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+    at Object.verifyFace (D:\projects\final-pixelate copy\NestGuard\backend\src\services\python.service.js:39:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async verifyParentFace (D:\projects\final-pixelate copy\NestGuard\backend\src\modules\faceRecognition\face.controller.js:40:20)
+[2026-06-19 15:59:18] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:29:18 +0000] "POST /api/face/verify-parent HTTP/1.1" 500 626 "-" "okhttp/4.9.2"
+[2026-06-19 15:59:30] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-06-19 15:59:30] INFO: NestGuard backend running on port 5000
+[2026-06-19 15:59:30] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 16:00:19] ERROR: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a351a1c913e52395697f598, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Error: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a351a1c913e52395697f598, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+    at Object.verifyFace (D:\projects\final-pixelate copy\NestGuard\backend\src\services\python.service.js:39:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async verifyParentFace (D:\projects\final-pixelate copy\NestGuard\backend\src\modules\faceRecognition\face.controller.js:40:20)
+[2026-06-19 16:00:19] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:30:19 +0000] "POST /api/face/verify-parent HTTP/1.1" 500 626 "-" "okhttp/4.9.2"
+[2026-06-19 16:01:15] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-06-19 16:01:15] INFO: NestGuard backend running on port 5000
+[2026-06-19 16:01:15] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 16:01:29] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:31:29 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 88 "-" "okhttp/4.9.2"
+[2026-06-19 16:03:15] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 16:03:15] INFO: NestGuard backend running on port 5000
+[2026-06-19 16:03:15] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 16:03:22] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 16:03:22] INFO: NestGuard backend running on port 5000
+[2026-06-19 16:03:22] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 16:04:05] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-06-19 16:04:05] INFO: NestGuard backend running on port 5000
+[2026-06-19 16:04:05] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 16:04:28] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:34:28 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 88 "-" "okhttp/4.9.2"
+[2026-06-19 16:05:54] INFO: MongoDB connected: ac-mdm3vof-shard-00-01.9begz4r.mongodb.net
+[2026-06-19 16:05:54] INFO: NestGuard backend running on port 5000
+[2026-06-19 16:05:54] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 16:06:12] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:36:12 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 88 "-" "okhttp/4.9.2"
+[2026-06-19 16:07:09] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:37:09 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 16:07:11] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:37:11 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 107 "-" "okhttp/4.9.2"
+[2026-06-19 16:07:59] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:37:59 +0000] "POST /api/students HTTP/1.1" 201 460 "-" "okhttp/4.9.2"
+[2026-06-19 16:08:01] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:38:01 +0000] "POST /api/parents HTTP/1.1" 201 452 "-" "okhttp/4.9.2"
+[2026-06-19 16:08:04] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:38:04 +0000] "POST /api/face/register-parent HTTP/1.1" 200 122 "-" "okhttp/4.9.2"
+[2026-06-19 16:08:04] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:38:04 +0000] "POST /api/guardians HTTP/1.1" 201 1141 "-" "okhttp/4.9.2"
+[2026-06-19 16:08:06] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:38:06 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 515 "-" "okhttp/4.9.2"
+[2026-06-19 16:08:28] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:38:28 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 88 "-" "okhttp/4.9.2"
+[2026-06-19 16:24:10] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:54:10 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 16:24:29] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-06-19 16:24:29] INFO: NestGuard backend running on port 5000
+[2026-06-19 16:24:29] INFO: API Docs: http://localhost:5000/api/docs
+[2026-06-19 16:24:34] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:54:34 +0000] "GET /api/students?limit=100 HTTP/1.1" 401 56 "-" "okhttp/4.9.2"
+[2026-06-19 16:24:37] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:54:37 +0000] "GET /api/students?limit=100 HTTP/1.1" 401 56 "-" "okhttp/4.9.2"
+[2026-06-19 16:24:38] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:54:38 +0000] "GET /api/students?limit=100 HTTP/1.1" 401 56 "-" "okhttp/4.9.2"
+[2026-06-19 16:24:39] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:54:39 +0000] "GET /api/students?limit=100 HTTP/1.1" 401 56 "-" "okhttp/4.9.2"
+[2026-06-19 16:24:40] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:54:40 +0000] "GET /api/students?limit=100 HTTP/1.1" 401 56 "-" "okhttp/4.9.2"
+[2026-06-19 16:25:22] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:55:22 +0000] "POST /api/auth/logout HTTP/1.1" 401 56 "-" "okhttp/4.9.2"
+[2026-06-19 16:25:29] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:55:29 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-06-19 16:25:30] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:55:30 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 16:25:32] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:55:32 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 464 "-" "okhttp/4.9.2"
+[2026-06-19 16:25:57] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:55:57 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 16:25:59] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:55:59 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 16:26:01] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:56:01 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 16:26:16] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:56:16 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 16:26:26] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:56:26 +0000] "GET /api/parents?limit=100 HTTP/1.1" 200 491 "-" "okhttp/4.9.2"
+[2026-06-19 16:26:29] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:56:29 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 16:27:07] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:57:07 +0000] "POST /api/students HTTP/1.1" 201 463 "-" "okhttp/4.9.2"
+[2026-06-19 16:27:09] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:57:09 +0000] "POST /api/parents HTTP/1.1" 201 452 "-" "okhttp/4.9.2"
+[2026-06-19 16:27:16] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:57:16 +0000] "POST /api/face/register-parent HTTP/1.1" 200 122 "-" "okhttp/4.9.2"
+[2026-06-19 16:27:17] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:57:17 +0000] "POST /api/guardians HTTP/1.1" 201 1144 "-" "okhttp/4.9.2"
+[2026-06-19 16:27:32] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:57:32 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 876 "-" "okhttp/4.9.2"
+[2026-06-19 16:27:35] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:57:35 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 192 "-" "okhttp/4.9.2"
+[2026-06-19 16:27:57] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:10:57:57 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 393 "-" "okhttp/4.9.2"
+[2026-06-19 16:30:27] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:00:27 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 393 "-" "okhttp/4.9.2"
+[2026-06-19 16:30:46] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:00:46 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 194 "-" "okhttp/4.9.2"
+[2026-06-19 16:30:55] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:00:55 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 393 "-" "okhttp/4.9.2"
+[2026-06-19 16:32:43] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:02:43 +0000] "GET /uploads/students/ba08ad0f-601f-4b19-a2d7-22732193d659.png HTTP/1.1" 200 1219871 "-" "okhttp/4.9.2"
+[2026-06-19 16:32:44] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:02:44 +0000] "GET /uploads/parents/203e9f1a-00e0-4232-9692-b7c529feb267.jpg HTTP/1.1" 200 3216210 "-" "okhttp/4.9.2"
+[2026-06-19 16:33:46] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:03:46 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-19 16:35:09] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:05:09 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 92 "-" "okhttp/4.9.2"
+[2026-06-19 16:35:23] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:05:23 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 393 "-" "okhttp/4.9.2"
+[2026-06-19 16:35:52] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:05:52 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 392 "-" "okhttp/4.9.2"
+[2026-06-19 16:35:56] INFO: Pickup request notified to school 6a3507bfdf1438e909a47820
+[2026-06-19 16:35:56] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:05:56 +0000] "POST /api/pickups HTTP/1.1" 201 726 "-" "okhttp/4.9.2"
+[2026-06-19 16:36:03] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:06:03 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 782 "-" "okhttp/4.9.2"
+[2026-06-19 16:36:05] INFO: ::ffff:192.168.1.102 - - [19/Jun/2026:11:06:05 +0000] "GET /api/pickups/history HTTP/1.1" 200 773 "-" "okhttp/4.9.2"
+[2026-06-21 17:11:28] INFO: MongoDB connected: ac-mdm3vof-shard-00-02.9begz4r.mongodb.net
+[2026-06-21 17:12:02] INFO: MongoDB connected: ac-mdm3vof-shard-00-02.9begz4r.mongodb.net
+[2026-06-21 17:12:02] INFO: NestGuard backend running on port 3500
+[2026-06-21 17:12:02] INFO: API Docs: http://localhost:3500/api/docs
+[2026-06-21 17:58:45] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-06-21 17:58:45] INFO: NestGuard backend running on port 3500
+[2026-06-21 17:58:45] INFO: API Docs: http://localhost:3500/api/docs
+[2026-06-21 18:00:22] INFO: ::1 - - [21/Jun/2026:12:30:22 +0000] "POST /api/auth/login HTTP/1.1" 401 49 "-" "curl/8.7.1"
+[2026-06-21 18:00:52] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:30:52 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-06-21 18:00:54] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:30:54 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 782 "-" "okhttp/4.9.2"
+[2026-06-21 18:01:00] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:31:00 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 876 "-" "okhttp/4.9.2"
+[2026-06-21 18:02:16] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:32:16 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 107 "-" "okhttp/4.9.2"
+[2026-06-21 18:03:14] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:33:14 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 607 "-" "okhttp/4.9.2"
+[2026-06-21 18:06:27] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:36:27 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-21 18:07:58] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:37:58 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 88 "-" "okhttp/4.9.2"
+[2026-06-21 18:18:51] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:48:51 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-21 18:19:29] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:49:29 +0000] "POST /api/students HTTP/1.1" 201 460 "-" "okhttp/4.9.2"
+[2026-06-21 18:19:30] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:49:30 +0000] "POST /api/parents HTTP/1.1" 201 450 "-" "okhttp/4.9.2"
+[2026-06-21 18:19:31] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:49:31 +0000] "POST /api/face/register-parent HTTP/1.1" 200 122 "-" "okhttp/4.9.2"
+[2026-06-21 18:19:31] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:49:31 +0000] "POST /api/guardians HTTP/1.1" 201 1139 "-" "okhttp/4.9.2"
+[2026-06-21 18:19:36] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:49:36 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 515 "-" "okhttp/4.9.2"
+[2026-06-21 18:19:54] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:49:54 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 92 "-" "okhttp/4.9.2"
+[2026-06-21 18:20:02] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:50:02 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-21 18:20:15] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:50:15 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 92 "-" "okhttp/4.9.2"
+[2026-06-21 18:20:34] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:50:34 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 92 "-" "okhttp/4.9.2"
+[2026-06-21 18:20:39] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:50:39 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-21 18:21:02] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:02 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-21 18:21:34] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:34 +0000] "POST /api/students HTTP/1.1" 201 464 "-" "okhttp/4.9.2"
+[2026-06-21 18:21:34] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:34 +0000] "POST /api/parents HTTP/1.1" 201 449 "-" "okhttp/4.9.2"
+[2026-06-21 18:21:36] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:36 +0000] "POST /api/face/register-parent HTTP/1.1" 200 122 "-" "okhttp/4.9.2"
+[2026-06-21 18:21:36] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:36 +0000] "POST /api/guardians HTTP/1.1" 201 1142 "-" "okhttp/4.9.2"
+[2026-06-21 18:21:38] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:38 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 928 "-" "okhttp/4.9.2"
+[2026-06-21 18:21:54] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:54 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 387 "-" "okhttp/4.9.2"
+[2026-06-21 18:21:54] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:54 +0000] "GET /uploads/students/1be8aa43-362e-4246-ae82-86237425ef12.jpg HTTP/1.1" 200 174496 "-" "okhttp/4.9.2"
+[2026-06-21 18:21:54] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:51:54 +0000] "GET /uploads/parents/0e48e8ec-8a0e-49bf-b409-291c1113d76a.jpg HTTP/1.1" 200 2040358 "-" "okhttp/4.9.2"
+[2026-06-21 18:22:09] INFO: Pickup request notified to school 6a3507bfdf1438e909a47820
+[2026-06-21 18:22:09] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:52:09 +0000] "POST /api/pickups HTTP/1.1" 201 724 "-" "okhttp/4.9.2"
+[2026-06-21 18:22:21] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:52:21 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 1195 "-" "okhttp/4.9.2"
+[2026-06-21 18:22:24] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:52:24 +0000] "GET /api/pickups/history HTTP/1.1" 200 1216 "-" "okhttp/4.9.2"
+[2026-06-21 18:23:03] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:53:03 +0000] "GET /api/parents?limit=100 HTTP/1.1" 200 865 "-" "okhttp/4.9.2"
+[2026-06-21 18:23:06] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:53:06 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-06-21 18:23:22] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:53:22 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 387 "-" "okhttp/4.9.2"
+[2026-06-21 18:25:01] INFO: ::ffff:192.168.29.209 - - [21/Jun/2026:12:55:01 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-07-07 03:17:52] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-07-07 03:17:52] INFO: NestGuard backend running on port 3500
+[2026-07-07 03:17:52] INFO: API Docs: http://localhost:3500/api/docs
+[2026-07-07 03:28:10] INFO: ::1 - - [06/Jul/2026:21:58:10 +0000] "GET /api/dashboard/stats HTTP/1.1" 401 47 "-" "curl/8.7.1"
+[2026-07-07 03:28:10] INFO: ::1 - - [06/Jul/2026:21:58:10 +0000] "GET / HTTP/1.1" 404 45 "-" "curl/8.7.1"
+[2026-07-07 03:28:22] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:58:22 +0000] "GET /api/dashboard/stats HTTP/1.1" 401 43 "-" "okhttp/4.9.2"
+[2026-07-07 03:28:27] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:58:27 +0000] "GET /api/parents?limit=100 HTTP/1.1" 401 43 "-" "okhttp/4.9.2"
+[2026-07-07 03:28:34] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:58:34 +0000] "GET /api/students?limit=100 HTTP/1.1" 401 43 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:01] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:01 +0000] "POST /api/students HTTP/1.1" 401 43 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:04] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:04 +0000] "POST /api/students HTTP/1.1" 401 43 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:10] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:10 +0000] "POST /api/auth/logout HTTP/1.1" 401 43 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:15] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:15 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:16] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:16 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 1195 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:35] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:35 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 387 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:36] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:36 +0000] "GET /uploads/students/1be8aa43-362e-4246-ae82-86237425ef12.jpg HTTP/1.1" 200 174496 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:37] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:37 +0000] "GET /uploads/parents/0e48e8ec-8a0e-49bf-b409-291c1113d76a.jpg HTTP/1.1" 200 2040358 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:49] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:49 +0000] "GET /api/parents?limit=100 HTTP/1.1" 200 865 "-" "okhttp/4.9.2"
+[2026-07-07 03:29:53] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:21:59:53 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 928 "-" "okhttp/4.9.2"
+[2026-07-07 03:30:09] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:22:00:09 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 387 "-" "okhttp/4.9.2"
+[2026-07-07 03:30:28] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:22:00:28 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 387 "-" "okhttp/4.9.2"
+[2026-07-07 03:31:27] INFO: ::ffff:192.168.1.101 - - [06/Jul/2026:22:01:27 +0000] "GET /api/dashboard/stats HTTP/1.1" 401 47 "-" "curl/8.7.1"
+[2026-07-07 03:32:07] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:22:02:07 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 387 "-" "okhttp/4.9.2"
+[2026-07-07 03:32:25] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:22:02:25 +0000] "GET /api/pickups/history HTTP/1.1" 200 1216 "-" "okhttp/4.9.2"
+[2026-07-07 03:32:28] INFO: ::ffff:192.168.1.124 - - [06/Jul/2026:22:02:28 +0000] "GET /api/pickups/history HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-07-07 04:00:08] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 04:02:48] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 05:36:50] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 06:06:57] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 06:24:01] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 06:40:13] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 06:51:45] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 07:09:44] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 07:13:10] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 07:29:21] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 07:47:19] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 07:52:45] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 08:08:34] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 08:24:30] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 08:40:38] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 08:53:45] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 09:10:18] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 09:27:06] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 09:54:45] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 10:26:56] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 10:53:09] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 11:37:45] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 11:40:06] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-07 13:22:39] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-08 11:16:44] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-07-08 11:16:44] INFO: NestGuard backend running on port 3500
+[2026-07-08 11:16:44] INFO: API Docs: http://localhost:3500/api/docs
+[2026-07-08 11:25:17] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:05:55:17 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-07-08 11:25:20] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:05:55:20 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 1195 "-" "okhttp/4.9.2"
+[2026-07-08 11:25:23] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:05:55:23 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 928 "-" "okhttp/4.9.2"
+[2026-07-08 11:25:41] ERROR: request to http://localhost:8001/face/verify failed, reason: 
+FetchError: request to http://localhost:8001/face/verify failed, reason: 
+    at ClientRequest.<anonymous> (/Users/labh/Desktop/Projects/NestGuard/backend/node_modules/node-fetch/lib/index.js:1501:11)
+    at ClientRequest.emit (node:events:520:22)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:508:20)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-07-08 11:25:41] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:05:55:41 +0000] "POST /api/face/verify-parent HTTP/1.1" 500 91 "-" "okhttp/4.9.2"
+[2026-07-08 11:29:59] INFO: MongoDB connected: ac-mdm3vof-shard-00-02.9begz4r.mongodb.net
+[2026-07-08 11:29:59] INFO: NestGuard backend running on port 3500
+[2026-07-08 11:29:59] INFO: API Docs: http://localhost:3500/api/docs
+[2026-07-08 11:30:00] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:06:00:00 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-07-08 11:30:01] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:06:00:01 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 1195 "-" "okhttp/4.9.2"
+[2026-07-08 11:30:17] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:06:00:17 +0000] "GET /api/dashboard/stats HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-07-08 11:30:25] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:06:00:25 +0000] "GET /api/students?limit=100 HTTP/1.1" 304 - "-" "okhttp/4.9.2"
+[2026-07-08 11:30:35] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:06:00:35 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 387 "-" "okhttp/4.9.2"
+[2026-07-08 11:30:36] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:06:00:36 +0000] "GET /uploads/students/1be8aa43-362e-4246-ae82-86237425ef12.jpg HTTP/1.1" 200 174496 "-" "okhttp/4.9.2"
+[2026-07-08 11:30:37] INFO: ::ffff:192.168.1.124 - - [08/Jul/2026:06:00:37 +0000] "GET /uploads/parents/0e48e8ec-8a0e-49bf-b409-291c1113d76a.jpg HTTP/1.1" 200 2040358 "-" "okhttp/4.9.2"
+[2026-07-08 11:49:02] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-08 11:51:08] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-08 11:51:24] INFO: MongoDB connected: ac-mdm3vof-shard-00-00.9begz4r.mongodb.net
+[2026-07-08 11:51:24] INFO: NestGuard backend running on port 3500
+[2026-07-08 11:51:24] INFO: API Docs: http://localhost:3500/api/docs
+[2026-07-08 11:53:47] WARN: MongoDB disconnected. Attempting reconnect...
+[2026-07-08 11:54:07] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:24:07 +0000] "POST /api/auth/login HTTP/1.1" 200 789 "-" "okhttp/4.9.2"
+[2026-07-08 11:54:10] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:24:10 +0000] "GET /api/dashboard/stats HTTP/1.1" 200 1195 "-" "okhttp/4.9.2"
+[2026-07-08 11:54:49] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:24:49 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 92 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:03] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:03 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 92 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:10] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:10 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 928 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:45] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:45 +0000] "POST /api/students HTTP/1.1" 201 463 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:46] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:46 +0000] "POST /api/parents HTTP/1.1" 201 449 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:49] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:49 +0000] "POST /api/face/register-parent HTTP/1.1" 200 122 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:49] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:49 +0000] "POST /api/guardians HTTP/1.1" 201 1141 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:51] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:51 +0000] "GET /api/students?limit=100 HTTP/1.1" 200 1340 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:58] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:58 +0000] "POST /api/face/verify-parent HTTP/1.1" 200 389 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:59] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:59 +0000] "GET /uploads/students/c8abce27-2224-4adb-a69d-f7d8495cb4e0.jpg HTTP/1.1" 200 83838 "-" "okhttp/4.9.2"
+[2026-07-08 11:55:59] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:25:59 +0000] "GET /uploads/parents/61864331-2957-4b3e-b0cc-cd8090616ee6.jpg HTTP/1.1" 200 3443197 "-" "okhttp/4.9.2"
+[2026-07-08 11:56:55] INFO: Pickup request notified to school 6a3507bfdf1438e909a47820
+[2026-07-08 11:56:55] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:26:55 +0000] "POST /api/pickups HTTP/1.1" 201 723 "-" "okhttp/4.9.2"
+[2026-07-08 11:57:02] INFO: ::ffff:10.237.43.51 - - [08/Jul/2026:06:27:02 +0000] "GET /api/pickups/history HTTP/1.1" 200 1881 "-" "okhttp/4.9.2"

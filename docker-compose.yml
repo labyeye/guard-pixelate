@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: nestguard-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    container_name: nestguard-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - MONGODB_URI=mongodb://mongodb:27017/nestguard
+      - PYTHON_SERVICE_URL=http://face-service:8000
+      - JWT_SECRET=your_jwt_secret_change_in_prod
+      - JWT_REFRESH_SECRET=your_refresh_secret_change_in_prod
+      - NODE_ENV=production
+    depends_on:
+      - mongodb
+      - face-service
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - ./backend/logs:/app/logs
+    restart: unless-stopped
+
+  face-service:
+    build: ./face-service
+    container_name: nestguard-face-service
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGODB_URI=mongodb://mongodb:27017/nestguard
+      - MATCH_THRESHOLD=0.68
+    depends_on:
+      - mongodb
+    volumes:
+      - face_uploads:/app/uploads
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+  face_uploads:

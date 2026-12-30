@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof -iTCP -sTCP:LISTEN -P -n)",
+      "Bash(ipconfig getifaddr *)",
+      "Bash(curl -sS -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3500/api/dashboard/stats --max-time 3)",
+      "Bash(curl -sS http://localhost:3500/ --max-time 3)",
+      "Bash(curl -sS -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8001/docs --max-time 3)",
+      "Bash(curl -sS -o /dev/null -w \"%{http_code}\\\\n\" --max-time 2 http://192.168.29.249:3500/)",
+      "Bash(curl -sS -o /dev/null -w \"%{http_code}\\\\n\" --max-time 3 http://192.168.1.101:3500/api/dashboard/stats)",
+      "Bash(grep -rn \"width:\\\\s*[0-9]\\\\{2,4\\\\}\" src/screens src/components)",
+      "Bash(npx babel *)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

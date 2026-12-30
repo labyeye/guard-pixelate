@@ -1,0 +1,52 @@
+[2026-06-19 15:33:29] ERROR: request to http://localhost:8000/face/register failed, reason: 
+FetchError: request to http://localhost:8000/face/register failed, reason: 
+    at ClientRequest.<anonymous> (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\node-fetch\lib\index.js:1501:11)
+    at ClientRequest.emit (node:events:531:35)
+    at emitErrorEvent (node:_http_client:105:11)
+    at Socket.socketErrorListener (node:_http_client:518:5)
+    at Socket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-06-19 15:45:18] ERROR: request to http://localhost:8000/face/register failed, reason: 
+FetchError: request to http://localhost:8000/face/register failed, reason: 
+    at ClientRequest.<anonymous> (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\node-fetch\lib\index.js:1501:11)
+    at ClientRequest.emit (node:events:531:35)
+    at emitErrorEvent (node:_http_client:105:11)
+    at Socket.socketErrorListener (node:_http_client:518:5)
+    at Socket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[2026-06-19 15:46:17] ERROR: E11000 duplicate key error collection: test.students index: admissionNumber_1_schoolId_1 dup key: { admissionNumber: "Dhsn", schoolId: ObjectId('6a35091299d9c91ea43daf69') }
+MongoServerError: E11000 duplicate key error collection: test.students index: admissionNumber_1_schoolId_1 dup key: { admissionNumber: "Dhsn", schoolId: ObjectId('6a35091299d9c91ea43daf69') }
+    at InsertOneOperation.handleOk (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\operations\execute_operation.js:214:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\operations\execute_operation.js:78:16)
+    at async Collection.insertOne (D:\projects\final-pixelate copy\NestGuard\backend\node_modules\mongodb\lib\collection.js:154:16)
+[2026-06-19 15:58:21] ERROR: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Error: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+    at Object.verifyFace (D:\projects\final-pixelate copy\NestGuard\backend\src\services\python.service.js:39:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async verifyParentFace (D:\projects\final-pixelate copy\NestGuard\backend\src\modules\faceRecognition\face.controller.js:40:20)
+[2026-06-19 15:59:18] ERROR: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Error: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a3519a7e65e937d21a784f9, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+    at Object.verifyFace (D:\projects\final-pixelate copy\NestGuard\backend\src\services\python.service.js:39:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async verifyParentFace (D:\projects\final-pixelate copy\NestGuard\backend\src\modules\faceRecognition\face.controller.js:40:20)
+[2026-06-19 16:00:19] ERROR: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a351a1c913e52395697f598, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Error: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 6a351a1c913e52395697f598, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+    at Object.verifyFace (D:\projects\final-pixelate copy\NestGuard\backend\src\services\python.service.js:39:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async verifyParentFace (D:\projects\final-pixelate copy\NestGuard\backend\src\modules\faceRecognition\face.controller.js:40:20)
+[2026-07-08 11:25:41] ERROR: request to http://localhost:8001/face/verify failed, reason: 
+FetchError: request to http://localhost:8001/face/verify failed, reason: 
+    at ClientRequest.<anonymous> (/Users/labh/Desktop/Projects/NestGuard/backend/node_modules/node-fetch/lib/index.js:1501:11)
+    at ClientRequest.emit (node:events:520:22)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:508:20)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
